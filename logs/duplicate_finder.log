@@ -1,0 +1,677 @@
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp09syrn7e
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16384, Skipped: 0, Cancelled: False
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp7ouq_3pu
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16, Skipped: 0, Cancelled: False
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp23nv5g1g
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 9, Skipped: 0, Cancelled: False
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 0 size-matched candidates to hash.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp_all_6tf
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 1, Skipped: 0, Cancelled: False
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 3 total files, 2 size-matched candidates to hash.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpga_eruu9
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 800, Skipped: 0, Cancelled: False
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Hashing cancelled at candidate 1 of 2.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpk4u1udo3
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 120, Skipped: 0, Cancelled: False
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpn6u33ckg
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 714, Skipped: 0, Cancelled: False
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmphe7ac16d
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: False
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpoauc4z67
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 18, Skipped: 0, Cancelled: False
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpwb_weqt1
+2026-12-02 23:19:27 | WARNING  | duplicate_finder.scanner | Cannot access directory 'C:\Users\devan\AppData\Local\Temp\tmpwb_weqt1\restricted': Access denied
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Scan finished. Files: 1, Total bytes: 2, Skipped: 1, Cancelled: False
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp1_9ozfkq
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Scan cancelled by user at 0 files.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: True
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpu2an49s5
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 48, Skipped: 0, Cancelled: False
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.report_generator | Exported 1 duplicate groups to CSV: C:\Users\devan\AppData\Local\Temp\tmpu2an49s5\reports\duplicates.csv
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpa3708puw
+2026-12-02 23:19:27 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 4300, Skipped: 0, Cancelled: False
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-02 23:19:27 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:19:47 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpr0x2rmtz
+2026-12-02 23:19:47 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 4006, Skipped: 0, Cancelled: False
+2026-12-02 23:19:47 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 3 total files, 2 size-matched candidates to hash.
+2026-12-02 23:19:47 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp73j_gd4e
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16384, Skipped: 0, Cancelled: False
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpf55gj315
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16, Skipped: 0, Cancelled: False
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpu1m8y5bc
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 9, Skipped: 0, Cancelled: False
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 0 size-matched candidates to hash.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp8iopk7rn
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 1, Skipped: 0, Cancelled: False
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 3 total files, 2 size-matched candidates to hash.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpzq_va984
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 800, Skipped: 0, Cancelled: False
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Hashing cancelled at candidate 1 of 2.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpng1rop1w
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 120, Skipped: 0, Cancelled: False
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpqbnt_ujm
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 714, Skipped: 0, Cancelled: False
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpaj8aeovs
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: False
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpx843cl5_
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 18, Skipped: 0, Cancelled: False
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmptitdwp9z
+2026-12-02 23:20:19 | WARNING  | duplicate_finder.scanner | Cannot access directory 'C:\Users\devan\AppData\Local\Temp\tmptitdwp9z\restricted': Access denied
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Scan finished. Files: 1, Total bytes: 2, Skipped: 1, Cancelled: False
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp7_xxnk7x
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Scan cancelled by user at 0 files.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: True
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpfsedwdhn
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 48, Skipped: 0, Cancelled: False
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.report_generator | Exported 1 duplicate groups to CSV: C:\Users\devan\AppData\Local\Temp\tmpfsedwdhn\reports\duplicates.csv
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpop9qev_y
+2026-12-02 23:20:19 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 4300, Skipped: 0, Cancelled: False
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-02 23:20:19 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp0mompfae
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16384, Skipped: 0, Cancelled: False
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpuilyn2vx
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16, Skipped: 0, Cancelled: False
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpfqrr2_rd
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 9, Skipped: 0, Cancelled: False
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 0 size-matched candidates to hash.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpxeixhxia
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 1, Skipped: 0, Cancelled: False
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 3 total files, 2 size-matched candidates to hash.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpiqw309x_
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 800, Skipped: 0, Cancelled: False
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Hashing cancelled at candidate 1 of 2.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmphylmz7li
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 120, Skipped: 0, Cancelled: False
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpl7gmtd5b
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 714, Skipped: 0, Cancelled: False
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpd1249rq1
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: False
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpb_e8s7b0
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 18, Skipped: 0, Cancelled: False
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp5zo38xdw
+2026-12-02 23:23:50 | WARNING  | duplicate_finder.scanner | Cannot access directory 'C:\Users\devan\AppData\Local\Temp\tmp5zo38xdw\restricted': Access denied
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Scan finished. Files: 1, Total bytes: 2, Skipped: 1, Cancelled: False
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmps9ecb6tb
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Scan cancelled by user at 0 files.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: True
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpci_q21an
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 48, Skipped: 0, Cancelled: False
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.report_generator | Exported 1 duplicate groups to CSV: C:\Users\devan\AppData\Local\Temp\tmpci_q21an\reports\duplicates.csv
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpta1q4a51
+2026-12-02 23:23:50 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 4300, Skipped: 0, Cancelled: False
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-02 23:23:50 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:24:10 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmphhtra01_\sample_workspace
+2026-12-02 23:24:10 | INFO     | duplicate_finder.scanner | Scan finished. Files: 10, Total bytes: 468650, Skipped: 0, Cancelled: False
+2026-12-02 23:24:10 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 10 total files, 9 size-matched candidates to hash.
+2026-12-02 23:24:10 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 3 duplicate groups.
+2026-12-02 23:24:10 | INFO     | duplicate_finder.report_generator | Exported 3 duplicate groups to CSV: C:\Users\devan\AppData\Local\Temp\tmphhtra01_\real_export.csv
+2026-12-02 23:24:45 | INFO     | duplicate_finder | Launching Duplicate File Finder & Storage Analyzer
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpe_xbeat3
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16384, Skipped: 0, Cancelled: False
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpf67imjfk
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16, Skipped: 0, Cancelled: False
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpzjj215cl
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 9, Skipped: 0, Cancelled: False
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 0 size-matched candidates to hash.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpxi_p9yhe
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 1, Skipped: 0, Cancelled: False
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 3 total files, 2 size-matched candidates to hash.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp5c5ugcf_
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 800, Skipped: 0, Cancelled: False
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Hashing cancelled at candidate 1 of 2.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpn8b9u1n2
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 120, Skipped: 0, Cancelled: False
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpq3pp4v0l
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 714, Skipped: 0, Cancelled: False
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp2azsrkdd
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: False
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpv7_am5tw
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 18, Skipped: 0, Cancelled: False
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp8w4pdnco
+2026-12-02 23:31:11 | WARNING  | duplicate_finder.scanner | Cannot access directory 'C:\Users\devan\AppData\Local\Temp\tmp8w4pdnco\restricted': Access denied
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Scan finished. Files: 1, Total bytes: 2, Skipped: 1, Cancelled: False
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp3l1hq_ym
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Scan cancelled by user at 0 files.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: True
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpmi9xdrsw
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 48, Skipped: 0, Cancelled: False
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.report_generator | Exported 1 duplicate groups to CSV: C:\Users\devan\AppData\Local\Temp\tmpmi9xdrsw\reports\duplicates.csv
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp0e28m78g
+2026-12-02 23:31:11 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 4300, Skipped: 0, Cancelled: False
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-02 23:31:11 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:31:19 | INFO     | duplicate_finder | Launching Duplicate File Finder & Storage Analyzer
+2026-12-02 23:32:18 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\Desktop\storage
+2026-12-02 23:32:18 | INFO     | duplicate_finder.scanner | Scan finished. Files: 24, Total bytes: 179070, Skipped: 0, Cancelled: False
+2026-12-02 23:32:18 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 24 total files, 0 size-matched candidates to hash.
+2026-12-02 23:32:18 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:35:55 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\Desktop\duplicate test
+2026-12-02 23:35:55 | INFO     | duplicate_finder.scanner | Scan finished. Files: 5, Total bytes: 105, Skipped: 0, Cancelled: False
+2026-12-02 23:35:55 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 5 total files, 4 size-matched candidates to hash.
+2026-12-02 23:35:55 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp_qu3sxh1
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16384, Skipped: 0, Cancelled: False
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpwt61mmt3
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16, Skipped: 0, Cancelled: False
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpzfmlryzv
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 9, Skipped: 0, Cancelled: False
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 0 size-matched candidates to hash.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpgd18kgxt
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 1, Skipped: 0, Cancelled: False
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 3 total files, 2 size-matched candidates to hash.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp4vx7y02j
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 800, Skipped: 0, Cancelled: False
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Hashing cancelled at candidate 1 of 2.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp6bfm1tny
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 120, Skipped: 0, Cancelled: False
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpxnqbnihf
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 714, Skipped: 0, Cancelled: False
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpf95j8348
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: False
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpndq_81du
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 18, Skipped: 0, Cancelled: False
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp5tt71l75
+2026-12-02 23:44:21 | WARNING  | duplicate_finder.scanner | Cannot access directory 'C:\Users\devan\AppData\Local\Temp\tmp5tt71l75\restricted': Access denied
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Scan finished. Files: 1, Total bytes: 2, Skipped: 1, Cancelled: False
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp9rqsdyy_
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Scan cancelled by user at 0 files.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: True
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmplkm8rmgd
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 48, Skipped: 0, Cancelled: False
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.report_generator | Exported 1 duplicate groups to CSV: C:\Users\devan\AppData\Local\Temp\tmplkm8rmgd\reports\duplicates.csv
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp4fu2cyds
+2026-12-02 23:44:21 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 4300, Skipped: 0, Cancelled: False
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-02 23:44:21 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:44:46 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp4lvu1gep\editorial_test_dir
+2026-12-02 23:44:46 | INFO     | duplicate_finder.scanner | Scan finished. Files: 7, Total bytes: 308920, Skipped: 0, Cancelled: False
+2026-12-02 23:44:46 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 7 total files, 6 size-matched candidates to hash.
+2026-12-02 23:44:46 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 3 duplicate groups.
+2026-12-02 23:44:46 | INFO     | duplicate_finder.report_generator | Exported 3 duplicate groups to CSV: C:\Users\devan\AppData\Local\Temp\tmp4lvu1gep\editorial_report.csv
+2026-12-02 23:44:46 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp4lvu1gep\unique_only
+2026-12-02 23:44:46 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 6, Skipped: 0, Cancelled: False
+2026-12-02 23:44:46 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:44:46 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:44:46 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp4lvu1gep\editorial_test_dir
+2026-12-02 23:44:46 | INFO     | duplicate_finder.scanner | Scan cancelled by user at 0 files.
+2026-12-02 23:44:46 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: True
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpysy6t_vn
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16384, Skipped: 0, Cancelled: False
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpxgq_2c32
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16, Skipped: 0, Cancelled: False
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp_753xyx9
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 9, Skipped: 0, Cancelled: False
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 0 size-matched candidates to hash.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpxj1drad4
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 1, Skipped: 0, Cancelled: False
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 3 total files, 2 size-matched candidates to hash.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpwjtaavnv
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 800, Skipped: 0, Cancelled: False
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Hashing cancelled at candidate 1 of 2.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpzc8srvor
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 120, Skipped: 0, Cancelled: False
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpbfw332bi
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 714, Skipped: 0, Cancelled: False
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpccxdyfsv
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: False
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpvd82hca5
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 18, Skipped: 0, Cancelled: False
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpb0mjnxa4
+2026-12-02 23:45:13 | WARNING  | duplicate_finder.scanner | Cannot access directory 'C:\Users\devan\AppData\Local\Temp\tmpb0mjnxa4\restricted': Access denied
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Scan finished. Files: 1, Total bytes: 2, Skipped: 1, Cancelled: False
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp_krc9bot
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Scan cancelled by user at 0 files.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: True
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmphqt7cz2c
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 48, Skipped: 0, Cancelled: False
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.report_generator | Exported 1 duplicate groups to CSV: C:\Users\devan\AppData\Local\Temp\tmphqt7cz2c\reports\duplicates.csv
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp0h6b6b56
+2026-12-02 23:45:13 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 4300, Skipped: 0, Cancelled: False
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-02 23:45:13 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:47:47 | INFO     | duplicate_finder | Launching Duplicate File Finder & Storage Analyzer
+2026-12-02 23:49:30 | INFO     | duplicate_finder | Launching Duplicate File Finder & Storage Analyzer
+2026-12-02 23:50:32 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\Desktop\duplicate test
+2026-12-02 23:50:32 | INFO     | duplicate_finder.scanner | Scan finished. Files: 5, Total bytes: 105, Skipped: 0, Cancelled: False
+2026-12-02 23:50:32 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 5 total files, 4 size-matched candidates to hash.
+2026-12-02 23:50:32 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:51:39 | INFO     | duplicate_finder | Launching Duplicate File Finder & Storage Analyzer
+2026-12-02 23:51:54 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\Desktop\duplicate test
+2026-12-02 23:51:54 | INFO     | duplicate_finder.scanner | Scan finished. Files: 5, Total bytes: 105, Skipped: 0, Cancelled: False
+2026-12-02 23:51:54 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 5 total files, 4 size-matched candidates to hash.
+2026-12-02 23:51:54 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpvown19i2
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16384, Skipped: 0, Cancelled: False
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp119x9322
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16, Skipped: 0, Cancelled: False
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp14ybl5u0
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 9, Skipped: 0, Cancelled: False
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 0 size-matched candidates to hash.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpz1jnmgv2
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 1, Skipped: 0, Cancelled: False
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 3 total files, 2 size-matched candidates to hash.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpd9xp2hf4
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 800, Skipped: 0, Cancelled: False
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Hashing cancelled at candidate 1 of 2.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpj6hxkz2h
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 120, Skipped: 0, Cancelled: False
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpgyha5b0j
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 714, Skipped: 0, Cancelled: False
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpw95yzsou
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: False
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpb4_6njjf
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 18, Skipped: 0, Cancelled: False
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpift2bzgd
+2026-12-02 23:56:04 | WARNING  | duplicate_finder.scanner | Cannot access directory 'C:\Users\devan\AppData\Local\Temp\tmpift2bzgd\restricted': Access denied
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Scan finished. Files: 1, Total bytes: 2, Skipped: 1, Cancelled: False
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp5kjssms0
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Scan cancelled by user at 0 files.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: True
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp20ptv7u1
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 48, Skipped: 0, Cancelled: False
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.report_generator | Exported 1 duplicate groups to CSV: C:\Users\devan\AppData\Local\Temp\tmp20ptv7u1\reports\duplicates.csv
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpiiz39pfx
+2026-12-02 23:56:04 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 4300, Skipped: 0, Cancelled: False
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-02 23:56:04 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:56:40 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpk6v4_8ir\dark_editorial_test
+2026-12-02 23:56:40 | INFO     | duplicate_finder.scanner | Scan finished. Files: 7, Total bytes: 294952, Skipped: 0, Cancelled: False
+2026-12-02 23:56:40 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 7 total files, 6 size-matched candidates to hash.
+2026-12-02 23:56:40 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 3 duplicate groups.
+2026-12-02 23:56:41 | INFO     | duplicate_finder.report_generator | Exported 3 duplicate groups to CSV: C:\Users\devan\AppData\Local\Temp\tmpk6v4_8ir\dark_report.csv
+2026-12-02 23:56:41 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpk6v4_8ir\clean_folder
+2026-12-02 23:56:41 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 9, Skipped: 0, Cancelled: False
+2026-12-02 23:56:41 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 0 size-matched candidates to hash.
+2026-12-02 23:56:41 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:56:41 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpk6v4_8ir\dark_editorial_test
+2026-12-02 23:56:41 | INFO     | duplicate_finder.scanner | Scan cancelled by user at 0 files.
+2026-12-02 23:56:41 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: True
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpssomwlgp
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16384, Skipped: 0, Cancelled: False
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpncjjw3gv
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16, Skipped: 0, Cancelled: False
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpi3mudy7j
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 9, Skipped: 0, Cancelled: False
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 0 size-matched candidates to hash.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp5njbgad_
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 1, Skipped: 0, Cancelled: False
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 3 total files, 2 size-matched candidates to hash.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpek19m0w6
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 800, Skipped: 0, Cancelled: False
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Hashing cancelled at candidate 1 of 2.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpn_rjhc2k
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 120, Skipped: 0, Cancelled: False
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp4ghj_dfe
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 714, Skipped: 0, Cancelled: False
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpjrqi3lfm
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: False
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpgun6d6k_
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 18, Skipped: 0, Cancelled: False
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp86z28l93
+2026-12-02 23:57:06 | WARNING  | duplicate_finder.scanner | Cannot access directory 'C:\Users\devan\AppData\Local\Temp\tmp86z28l93\restricted': Access denied
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Scan finished. Files: 1, Total bytes: 2, Skipped: 1, Cancelled: False
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp_bo0buh0
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Scan cancelled by user at 0 files.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: True
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmplhommp82
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 48, Skipped: 0, Cancelled: False
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.report_generator | Exported 1 duplicate groups to CSV: C:\Users\devan\AppData\Local\Temp\tmplhommp82\reports\duplicates.csv
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp7r_un3a7
+2026-12-02 23:57:06 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 4300, Skipped: 0, Cancelled: False
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-02 23:57:06 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-02 23:58:17 | INFO     | duplicate_finder | Launching Duplicate File Finder & Storage Analyzer
+2026-12-02 23:58:51 | INFO     | duplicate_finder | Launching Duplicate File Finder & Storage Analyzer
+2026-12-02 23:59:08 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\Desktop\duplicate test
+2026-12-02 23:59:08 | INFO     | duplicate_finder.scanner | Scan finished. Files: 5, Total bytes: 105, Skipped: 0, Cancelled: False
+2026-12-02 23:59:08 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 5 total files, 4 size-matched candidates to hash.
+2026-12-02 23:59:08 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp27k66iow
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16384, Skipped: 0, Cancelled: False
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpqkgpaphb
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16, Skipped: 0, Cancelled: False
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmprtqufhso
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 9, Skipped: 0, Cancelled: False
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 0 size-matched candidates to hash.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpxk0leucj
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 1, Skipped: 0, Cancelled: False
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 3 total files, 2 size-matched candidates to hash.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpqw_j5h43
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 800, Skipped: 0, Cancelled: False
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Hashing cancelled at candidate 1 of 2.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmplxbfkjxo
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 120, Skipped: 0, Cancelled: False
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpw69m0wtz
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 714, Skipped: 0, Cancelled: False
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpfc0xqk80
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: False
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp04obk0gm
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 18, Skipped: 0, Cancelled: False
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpol3tg01h
+2026-12-03 00:03:39 | WARNING  | duplicate_finder.scanner | Cannot access directory 'C:\Users\devan\AppData\Local\Temp\tmpol3tg01h\restricted': Access denied
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Scan finished. Files: 1, Total bytes: 2, Skipped: 1, Cancelled: False
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpe7warpn6
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Scan cancelled by user at 0 files.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: True
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpju50nuhv
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 48, Skipped: 0, Cancelled: False
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.report_generator | Exported 1 duplicate groups to CSV: C:\Users\devan\AppData\Local\Temp\tmpju50nuhv\reports\duplicates.csv
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpwvv00dd5
+2026-12-03 00:03:39 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 4300, Skipped: 0, Cancelled: False
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-03 00:03:39 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-03 00:03:59 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp1qv_dh9i\typography_audit
+2026-12-03 00:03:59 | INFO     | duplicate_finder.scanner | Scan finished. Files: 4, Total bytes: 300500, Skipped: 0, Cancelled: False
+2026-12-03 00:03:59 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 4 total files, 4 size-matched candidates to hash.
+2026-12-03 00:03:59 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-03 00:04:20 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpydf4ju1u\typography_audit
+2026-12-03 00:04:20 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 300000, Skipped: 0, Cancelled: False
+2026-12-03 00:04:20 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 00:04:20 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-03 00:04:58 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp7du7fov_\typography_audit
+2026-12-03 00:04:58 | INFO     | duplicate_finder.scanner | Scan finished. Files: 4, Total bytes: 300500, Skipped: 0, Cancelled: False
+2026-12-03 00:04:58 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 4 total files, 4 size-matched candidates to hash.
+2026-12-03 00:04:58 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-03 00:04:58 | INFO     | duplicate_finder.report_generator | Exported 2 duplicate groups to CSV: C:\Users\devan\AppData\Local\Temp\tmp7du7fov_\typo_report.csv
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp9_8c2chm
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16384, Skipped: 0, Cancelled: False
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpe2vbyvn3
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16, Skipped: 0, Cancelled: False
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpwgu0ai36
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 9, Skipped: 0, Cancelled: False
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 0 size-matched candidates to hash.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpi4ynobm4
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 1, Skipped: 0, Cancelled: False
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 3 total files, 2 size-matched candidates to hash.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp92rby65n
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 800, Skipped: 0, Cancelled: False
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Hashing cancelled at candidate 1 of 2.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpgun887ku
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 120, Skipped: 0, Cancelled: False
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpwbtlctdm
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 714, Skipped: 0, Cancelled: False
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpq00wfif3
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: False
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp7gowmign
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 18, Skipped: 0, Cancelled: False
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp_t0kim_r
+2026-12-03 00:05:14 | WARNING  | duplicate_finder.scanner | Cannot access directory 'C:\Users\devan\AppData\Local\Temp\tmp_t0kim_r\restricted': Access denied
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Scan finished. Files: 1, Total bytes: 2, Skipped: 1, Cancelled: False
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpmkpkrgsh
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Scan cancelled by user at 0 files.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: True
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpoo3dfwal
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 48, Skipped: 0, Cancelled: False
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.report_generator | Exported 1 duplicate groups to CSV: C:\Users\devan\AppData\Local\Temp\tmpoo3dfwal\reports\duplicates.csv
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpisxco7a3
+2026-12-03 00:05:14 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 4300, Skipped: 0, Cancelled: False
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-03 00:05:14 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-03 00:07:02 | INFO     | duplicate_finder | Launching Duplicate File Finder & Storage Analyzer
+2026-12-03 00:07:25 | INFO     | duplicate_finder | Launching Duplicate File Finder & Storage Analyzer
+2026-12-03 00:10:07 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\Desktop\duplicate test
+2026-12-03 00:10:07 | INFO     | duplicate_finder.scanner | Scan finished. Files: 5, Total bytes: 105, Skipped: 0, Cancelled: False
+2026-12-03 00:10:07 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 5 total files, 4 size-matched candidates to hash.
+2026-12-03 00:10:07 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-03 00:10:45 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\Desktop\duplicate test
+2026-12-03 00:10:45 | INFO     | duplicate_finder.scanner | Scan finished. Files: 5, Total bytes: 105, Skipped: 0, Cancelled: False
+2026-12-03 00:10:45 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 5 total files, 4 size-matched candidates to hash.
+2026-12-03 00:10:45 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-03 00:10:47 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\Desktop\duplicate test
+2026-12-03 00:10:47 | INFO     | duplicate_finder.scanner | Scan finished. Files: 5, Total bytes: 105, Skipped: 0, Cancelled: False
+2026-12-03 00:10:47 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 5 total files, 4 size-matched candidates to hash.
+2026-12-03 00:10:47 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-03 00:10:48 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\Desktop\duplicate test
+2026-12-03 00:10:48 | INFO     | duplicate_finder.scanner | Scan finished. Files: 5, Total bytes: 105, Skipped: 0, Cancelled: False
+2026-12-03 00:10:48 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 5 total files, 4 size-matched candidates to hash.
+2026-12-03 00:10:48 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-03 21:56:21 | INFO     | duplicate_finder | Launching Duplicate File Finder & Storage Analyzer
+2026-12-03 22:10:55 | WARNING  | duplicate_finder.intro | Intro watchdog triggered after 14.0s
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpmrwi8b95
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16384, Skipped: 0, Cancelled: False
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmphks_r6d1
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16, Skipped: 0, Cancelled: False
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpdd982_r4
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 9, Skipped: 0, Cancelled: False
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 0 size-matched candidates to hash.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpgt6btn_p
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 1, Skipped: 0, Cancelled: False
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 3 total files, 2 size-matched candidates to hash.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp3fkzoy_v
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 800, Skipped: 0, Cancelled: False
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Hashing cancelled at candidate 1 of 2.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpyydgz_l9
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 120, Skipped: 0, Cancelled: False
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmph70ftyep
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 714, Skipped: 0, Cancelled: False
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp6oizic02
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: False
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpcfy42cb8
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 18, Skipped: 0, Cancelled: False
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmppo7vev35
+2026-12-03 22:14:57 | WARNING  | duplicate_finder.scanner | Cannot access directory 'C:\Users\devan\AppData\Local\Temp\tmppo7vev35\restricted': Access denied
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Scan finished. Files: 1, Total bytes: 2, Skipped: 1, Cancelled: False
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpb8_88nyh
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Scan cancelled by user at 0 files.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: True
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp7ozj32t3
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 48, Skipped: 0, Cancelled: False
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.report_generator | Exported 1 duplicate groups to CSV: C:\Users\devan\AppData\Local\Temp\tmp7ozj32t3\reports\duplicates.csv
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp1m_dbfkq
+2026-12-03 22:14:57 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 4300, Skipped: 0, Cancelled: False
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-03 22:14:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-03 22:15:59 | INFO     | duplicate_finder | Launching Duplicate File Finder & Storage Analyzer
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpee8agcys
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16384, Skipped: 0, Cancelled: False
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpy70tkn5m
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 16, Skipped: 0, Cancelled: False
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmphv3y4owp
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 9, Skipped: 0, Cancelled: False
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 0 size-matched candidates to hash.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpkywtzz9_
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 1, Skipped: 0, Cancelled: False
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 3 total files, 2 size-matched candidates to hash.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp3jh9boxx
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 800, Skipped: 0, Cancelled: False
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Hashing cancelled at candidate 1 of 2.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 0 duplicate groups.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp1f70ahyr
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 120, Skipped: 0, Cancelled: False
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpj3zl27dn
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 714, Skipped: 0, Cancelled: False
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpeau7hdv5
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: False
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpz593x14_
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Scan finished. Files: 3, Total bytes: 18, Skipped: 0, Cancelled: False
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp1fqbf712
+2026-12-03 22:16:29 | WARNING  | duplicate_finder.scanner | Cannot access directory 'C:\Users\devan\AppData\Local\Temp\tmp1fqbf712\restricted': Access denied
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Scan finished. Files: 1, Total bytes: 2, Skipped: 1, Cancelled: False
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmprk158d19
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Scan cancelled by user at 0 files.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Scan finished. Files: 0, Total bytes: 0, Skipped: 0, Cancelled: True
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmpwfjmm6mu
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Scan finished. Files: 2, Total bytes: 48, Skipped: 0, Cancelled: False
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 2 total files, 2 size-matched candidates to hash.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 1 duplicate groups.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.report_generator | Exported 1 duplicate groups to CSV: C:\Users\devan\AppData\Local\Temp\tmpwfjmm6mu\reports\duplicates.csv
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\AppData\Local\Temp\tmp0f6ir8mn
+2026-12-03 22:16:29 | INFO     | duplicate_finder.scanner | Scan finished. Files: 6, Total bytes: 4300, Skipped: 0, Cancelled: False
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 6 total files, 5 size-matched candidates to hash.
+2026-12-03 22:16:29 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-03 22:16:55 | INFO     | duplicate_finder | Launching Duplicate File Finder & Storage Analyzer
+2026-12-03 22:17:28 | INFO     | duplicate_finder | Launching Duplicate File Finder & Storage Analyzer
+2026-12-03 22:17:57 | INFO     | duplicate_finder.scanner | Starting recursive scan in: C:\Users\devan\Desktop\duplicate test
+2026-12-03 22:17:57 | INFO     | duplicate_finder.scanner | Scan finished. Files: 5, Total bytes: 105, Skipped: 0, Cancelled: False
+2026-12-03 22:17:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection: 5 total files, 4 size-matched candidates to hash.
+2026-12-03 22:17:57 | INFO     | duplicate_finder.duplicate_detector | Duplicate detection complete. Found 2 duplicate groups.
+2026-12-03 22:18:03 | INFO     | duplicate_finder | Launching Duplicate File Finder & Storage Analyzer
